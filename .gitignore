@@ -1,0 +1,12 @@
+bin/
+*.exe
+*.out
+*.test
+dist/
+build/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
